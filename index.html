@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Libro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="titulo">Proyecto de Libro</h1>
+        <button onclick="cambiarTitulo()">Cambiar Título</button>
+    </header>
+
+    <main>
+        <section class="ciudades" id="ciudades">
+            <div class="columna">
+                <h3 class="ciudad">London</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="columna">
+                <h3 class="ciudad">Paris</h3>
+                <p>Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.</p>
+            </div>
+            <div class="columna">
+                <h3 class="ciudad">Tokyo</h3>
+                <p>Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
+            </div>
+        </section>
+
+        <button onclick="ordenar()">Ordenar en filas</button>
+        <button onclick="cambiarColores()">Cambiar Colores</button>
+    </main>
+
+    <footer>
+        <p>FOOTER</p>
+        <button onclick="agregarImagen()">Agregar Imagen</button>
+        <div id="contenedorImagen"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
